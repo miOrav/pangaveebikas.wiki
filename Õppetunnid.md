@@ -16,5 +16,3 @@ Ning veel vähem saab mainimata jätta kõiki omandatud praktilisi teadmisi:<br>
 * Kolme inimese projekti puhul ei ole 4 arvutit ja 8 ekraani liiast
 * Loovus lendab vabas õhus ja parimad ideed püütakse läbi huumorivõtme
 * Loovus pole ainus, mis lendab...
-
-[Tagasi pealehele](https://github.com/miOrav/pangaveebikas/wiki)
