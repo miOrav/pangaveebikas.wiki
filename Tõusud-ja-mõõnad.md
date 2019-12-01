@@ -8,5 +8,3 @@ Vaatamata ilmadele ja tujudele (või pigem nende puudumisele) saime ühel ilusal
 Hea sõber google tuleb alati raskel hetkel appi ning erinevates juhendites tuhnides saime lõpuks kamba peale üllatavalt hea arusaama gitist ning pushimise/pullimise/mergimise järjekorrast ning conflictide lahendamisest.<br><br>
 Vaatamata erroritele panime pead kokku ja lahendasime kõik puudujäägid koodis ära. Kaasa arvatud need puudujäägid mida ei olnud ning mis täitusid iseeneslikult ülejäänud koodi silumisel.<br><br>
 Laupäeva õhtul 23-st avastades, et projekti finaliseerimisaeg on pühapäeva varahommikul kell 4.30 suutsime märkimisväärse kiiruse ja usinusega kokku kutsuda selle sama ägeda meeskonna, kes eelnevalt kolmapäeval peaaegu projekti valmis kirjutas. Tänu kiirele reageerimisele saadi isegi mõistlikul ajal veel magama.
-
-[Tagasi pealehele](https://github.com/miOrav/pangaveebikas/wiki)
