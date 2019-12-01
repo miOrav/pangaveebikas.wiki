@@ -1,4 +1,4 @@
-# Teretulemast Darthbanki veebilehe wikisse!
+# Teretulemast **Darthbanki** veebilehe wikisse!
 
 Klikka linkidel, et lugeda rohkem meie projekti kohta:<br>
 [Veebilehe tutvustus](https://github.com/miOrav/pangaveebikas/wiki/Darthbank-tutvustus)
