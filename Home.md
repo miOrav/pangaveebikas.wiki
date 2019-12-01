@@ -1,8 +1,8 @@
 # Teretulemast **Darthbanki** veebilehe wikisse!
 
 Klikka linkidel, et lugeda rohkem meie projekti kohta:<br>
-[Veebilehe tutvustus](https://github.com/miOrav/pangaveebikas/wiki/Darthbank-tutvustus)
-[Meeskonna koosseis](https://github.com/miOrav/pangaveebikas/wiki/Brothers-in-code)
+[Veebilehe tutvustus](https://github.com/miOrav/pangaveebikas/wiki/Darthbank-tutvustus)<br>
+[Meeskonna koosseis](https://github.com/miOrav/pangaveebikas/wiki/Brothers-in-code)<br>
 
 Mida veebileht tutvustab või mis on selle lehe eesmärk?
 Kes on tiimiliikmed?
