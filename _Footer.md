@@ -1,0 +1,1 @@
+## [Tagasi pealehele](https://github.com/miOrav/pangaveebikas/wiki)
