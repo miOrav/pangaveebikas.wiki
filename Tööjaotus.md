@@ -26,5 +26,3 @@ Koostas vahelehe "rohkem infot", kirjutas panga asutajatele taustalood, koostas 
 Leidis aja ja koha meeskonna kokkukutsumiseks ning projektile alguse tegemiseks ja punkti panemiseks.
 * ### Wiki
 Kirjutas projektile _wiki_ lehe.
-
-[Tagasi pealehele](https://github.com/miOrav/pangaveebikas/wiki)
