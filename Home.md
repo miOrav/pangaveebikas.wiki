@@ -2,6 +2,7 @@
 
 Klikka linkidel, et lugeda rohkem meie projekti kohta:<br>
 [Veebilehe tutvustus](https://github.com/miOrav/pangaveebikas/wiki/Darthbank-tutvustus)
+[Meeskonna koosseis]()
 
 Mida veebileht tutvustab või mis on selle lehe eesmärk?
 Kes on tiimiliikmed?
