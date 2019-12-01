@@ -17,4 +17,4 @@ Ning veel vähem saab mainimata jätta kõiki omandatud praktilisi teadmisi:<br>
 * Loovus lendab vabas õhus ja parimad ideed püütakse läbi huumorivõtme
 * Loovus pole ainus, mis lendab...
 
-[Tagasi pealehele](https://github.com/miOrav/pangaveebikas/wiki/home)
+[Tagasi pealehele](https://github.com/miOrav/pangaveebikas/wiki)
