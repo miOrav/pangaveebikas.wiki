@@ -1,7 +1,8 @@
 # Teretulemast Darthbanki veebilehe wikisse!
 
-Klikka linkidel, et lugeda rohkem meie projekti kohta:
-Veebilehe tutvustus
+Klikka linkidel, et lugeda rohkem meie projekti kohta:<br>
+[Veebilehe tutvustus](https://github.com/miOrav/pangaveebikas/wiki/Darthbank-tutvustus)
+
 Mida veebileht tutvustab või mis on selle lehe eesmärk?
 Kes on tiimiliikmed?
 Milline on tiimisisene tööjaotus?
